@@ -1,4 +1,4 @@
-# Adriany Arno
+# Adrian Yarno
 ### Analista de Dados | Engenheiro de Sistemas Embarcados | Especialista em TI
 
 Olá! Sou um profissional de tecnologia com sólida experiência em infraestrutura, hardware e análise de dados. Atualmente, foco em transformar dados em decisões estratégicas e desenvolver soluções robustas em sistemas embarcados e ambientes de nuvem.
