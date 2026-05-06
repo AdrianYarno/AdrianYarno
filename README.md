@@ -1,17 +1,17 @@
 # Adrian Yarno
 ### Analista de Dados | Engenheiro de Sistemas Embarcados | Especialista em TI
 
-Olá! Sou um profissional de tecnologia com sólida experiência em infraestrutura, hardware e análise de dados. Atualmente, foco em transformar dados em decisões estratégicas e desenvolver soluções robustas em sistemas embarcados e ambientes de nuvem.
+Olá! Sou um profissional de tecnologia com sólida trajetória em infraestrutura, hardware e análise de dados. Atualmente, foco em transformar dados em decisões estratégicas e desenvolver soluções robustas em sistemas embarcados e ambientes de nuvem.
 
 ---
 
 ## 🛠️ Tecnologias e Ferramentas
 
 ### 📊 Dados e Cloud
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![SQL](https://img.shields.io/badge/sql-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
 ### 🔌 Hardware e Embarcados
@@ -23,23 +23,24 @@ Olá! Sou um profissional de tecnologia com sólida experiência em infraestrutu
 ### ⚙️ Infraestrutura e Suporte
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Zabbix](https://img.shields.io/badge/Zabbix-CC0000?style=for-the-badge&logo=zabbix&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 
 ---
 
-## 💼 Resumo Profissional
+## 💼 Experiência Profissional
 
-* **Data & Cloud:** Desenvolvimento de pipelines de dados e gestão de infraestrutura em Oracle Cloud (OCI), incluindo VCNs e NAT Gateways.
-* **Sistemas Embarcados:** Experiência técnica em residência de sistemas embarcados, atuando desde o hardware até a camada de aplicação.
-* **Suporte e RMA:** Vasta experiência em manutenção de hardware, eletrônica e suporte técnico especializado.
-* **Gestão:** Atuação em supervisão de operações e governança de TI.
-
+* **Data & Cloud:** Experiência com **AWS** (Compute, Storage, Databases) e suporte a infraestrutura em nuvem (Azure/OCI)
+* **Observabilidade:** Monitoramento e performance de infraestrutura utilizando **Zabbix** e **Grafana**
+* **Sistemas Embarcados:** Desenvolvimento técnico focado em hardware e integração de sistemas de baixo nível
+* **Suporte e RMA:** Histórico sólido em manutenção de hardware, eletrônica e atendimento especializado (Help Desk)
 ---
 
-## 🎓 Formação
-* **Residência em Sistemas Embarcados** (Concluída)
-* **Especialização em TI e Redes**
-* **Foco Atual:** Engenharia de Dados e Business Intelligence
+## 🎓 Formação Acadêmica
+* **Tecnólogo em Análise e Desenvolvimento de Sistemas** – UNIFOR (Em andamento - Prev. 06/2027)
+* **Residência em Tecnologia de Sistemas Embarcados** – IFCE (Concluída em 04/2026)
+* **Técnico em Informática** – E.E.E.P. Marvin (Concluído em 12/2016)
+* **Foco Atual**: Engenharia de Dados e Business Intelligence 
 
 ---
 
