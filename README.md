@@ -37,7 +37,7 @@ Olá! Sou um profissional de tecnologia com sólida trajetória em infraestrutur
 ---
 
 ## 🎓 Formação Acadêmica
-* **Tecnólogo em Análise e Desenvolvimento de Sistemas** – UNIFOR (Em andamento - Prev. 06/2027)
+* **Tecnólogo em Análise e Desenvolvimento de Sistemas** – UNI7 (Em andamento - Prev. 06/2027)
 * **Residência em Tecnologia de Sistemas Embarcados** – IFCE (Concluída em 04/2026)
 * **Técnico em Informática** – E.E.E.P. Marvin (Concluído em 12/2016)
 * **Foco Atual**: Engenharia de Dados e Business Intelligence 
